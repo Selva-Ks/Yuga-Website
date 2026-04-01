@@ -1,0 +1,21 @@
+<svg width="216" height="174" viewBox="0 0 216 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.951" filter="url(#filter0_d_461_3892)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M124.105 12.1675C145.518 10.6853 161.735 19.0424 172.756 37.239C177.314 46.5 179.105 56.2498 178.128 66.4892C197.355 78.6817 205.712 96.1924 203.2 119.02C199.681 137.105 189.633 150.139 173.054 158.12C169.013 159.777 164.835 160.971 160.518 161.701C128.482 162.1 96.4467 162.1 64.4107 161.701C35.6554 156.028 18.4438 138.816 12.7752 110.066C10.2091 84.0936 19.6609 63.8972 41.1299 49.4763C54.8369 41.5489 69.462 39.0615 85.0052 42.0146C92.9719 25.3885 106.005 15.4393 124.105 12.1675ZM127.09 25.3002C110.973 27.7829 100.725 36.9358 96.3471 52.7595C95.1323 55.4672 93.043 56.8599 90.0792 56.9381C80.6576 53.7492 71.1066 53.252 61.426 55.4457C38.8604 62.5953 26.9215 78.0161 25.6095 101.709C27.5746 127.652 41.3042 143.272 66.7984 148.569C97.2425 148.967 127.687 148.967 158.131 148.569C160.566 148.159 162.954 147.562 165.294 146.778C179.294 141.137 187.552 130.889 190.067 116.035C191.343 97.1911 183.484 83.7599 166.488 75.7418C164.789 74.2357 163.794 72.3452 163.503 70.0708C164.655 64.7521 164.953 59.3796 164.398 53.9534C159.236 34.9993 146.799 25.4482 127.09 25.3002Z" fill="url(#paint0_radial_461_3892)"/>
+</g>
+<defs>
+<filter id="filter0_d_461_3892" x="0.364258" y="0" width="215.271" height="174" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.156863 0 0 0 0 0.227451 0 0 0 0 0.415686 0 0 0 0.12 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_461_3892"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_461_3892" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_461_3892" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(108 87) rotate(90) scale(75 95.6355)">
+<stop stop-color="#415FF2"/>
+<stop offset="1" stop-color="#AC3AD3"/>
+</radialGradient>
+</defs>
+</svg>

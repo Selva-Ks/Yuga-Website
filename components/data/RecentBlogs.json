@@ -1,0 +1,59 @@
+[
+  {
+    "id":1,
+    "category":"E-Commerce",
+    "name":"Revolutionising-eCommerce",
+    "timeLimit":"Aug 2024",
+    "image3":"blogarrow",
+    "heading":"Revolutionising eCommerce: How AI/ML Technologies Drive Success",
+    "content":"In the fast-paced world of eCommerce, leveraging the latest technologies is crucial for staying competitive and meeting the evolving demands of customers.",
+    "title":"Learn more",
+    "imglink":"https://pirai-web.s3.ap-south-1.amazonaws.com/blogs/dns-spoofing-blog-bnr.jpg"
+  }, 
+    {
+      "id":2,
+      "category":"Security",
+      "name":"DNS-Spoofing",
+      "timeLimit":"Jul 2024",
+      "image3":"blogarrow",
+      "heading":"Domain Name Server (DNS) Spoofing",
+      "content":"DNS Spoofing is a type of attack in which the DNS records are altered to redirect the online traffic to a spoofed..",
+      "title":"Learn more",
+      "imglink":"https://pirai-web.s3.ap-south-1.amazonaws.com/blogs/dns-spoofing-blog-bnr.jpg"
+    },
+    {
+      "id":3,
+      "category": "Cybersecurity",
+      "name": "Ransomware-Understanding-the-Modern-Digital-Threat",
+      "timeLimit": "May 2024",
+      "image3": "blogarrow",
+      "heading": "Ransomware: Understanding the Modern Digital Threat",
+      "content": "In the first part of this blog series, we explored the critical role of VAPT in strengthening your organization's defenses against cyberattacks..",
+      "title": "Learn more",
+      "imglink":"https://pirai-web.s3.ap-south-1.amazonaws.com/blogs/pirai_ram_ware_bnr.jpg"
+    },
+    {
+      "id":4,
+      "category": "Cybersecurity",
+      "name": "Understanding-and-Preventing-Man-in-the-Middle-MITM-Attacks",
+      "timeLimit": " May 2024",
+      "image3": "blogarrow",
+      "heading": "Understanding and Preventing Man-in-the-Middle (MITM) Attacks",
+      "content": "Man-in-the-Middle (MITM) attacks pose a significant threat, allowing attackers to eavesdrop on communication channels and potentially steal confidential information.....",
+      "title": "Learn more",
+      "imglink":"https://pirai-web.s3.ap-south-1.amazonaws.com/blogs/pirai_mitm_blog_3.gif"
+    },
+    
+    {
+      "id":6,
+      "category": "DevOps",
+      "name": "Security-Requirements-for-a-DevOps-Workflow",
+      "timeLimit": "April 2024",
+      "image3": "blogarrow",
+      "heading": "Security Requirements for a DevOps Workflow",
+      "content": "The software development landscape is a whirlwind of agility. DevOps, a methodology that merges development (Dev) and operations (Ops), has become the go-to approach for delivering applications faster and more efficiently...",
+      "title": "Learn more",
+      "imglink":"https://pirai-web.s3.ap-south-1.amazonaws.com/blogs/dns-spoofing-blog-bnr.jpg"
+    }
+  ]
+  
